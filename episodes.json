@@ -13,6 +13,13 @@
       "description": "What this series is for, and what comes next.",
       "published": "2026-12-01T21:40:00+00:00",
       "guid": "compounder-000-trailer"
+    },
+    {
+      "file": "episodes/001-where-your-next-euro-goes.mp3",
+      "title": "1. Where Your Next Euro Goes",
+      "description": "Capital allocation for owner operators: the Singleton story, the five places a euro can go, and how to set a hurdle rate.",
+      "published": "2026-12-01T21:57:00+00:00",
+      "guid": "compounder-001"
     }
   ]
 }

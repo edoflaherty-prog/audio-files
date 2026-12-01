@@ -6,12 +6,22 @@
     <atom:link href="https://edoflaherty-prog.github.io/audio-files/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private series on capital allocation, team building and owner judgement.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 01 Dec 2026 21:40:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 21:57:00 +0000</lastBuildDate>
     <itunes:author>The Compounder</itunes:author>
     <itunes:image href="https://edoflaherty-prog.github.io/audio-files/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>1. Where Your Next Euro Goes</title>
+      <description>Capital allocation for owner operators: the Singleton story, the five places a euro can go, and how to set a hurdle rate.</description>
+      <itunes:summary>Capital allocation for owner operators: the Singleton story, the five places a euro can go, and how to set a hurdle rate.</itunes:summary>
+      <guid isPermaLink="false">compounder-001</guid>
+      <pubDate>Tue, 01 Dec 2026 21:57:00 +0000</pubDate>
+      <enclosure url="https://edoflaherty-prog.github.io/audio-files/episodes/001-where-your-next-euro-goes.mp3" length="4953476" type="audio/mpeg"/>
+      <itunes:duration>495</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Trailer: Episode Zero</title>
       <description>What this series is for, and what comes next.</description>
