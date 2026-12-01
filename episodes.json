@@ -1,0 +1,18 @@
+{
+  "show": {
+    "title": "The Compounder",
+    "description": "A private series on capital allocation, team building and owner judgement.",
+    "author": "The Compounder",
+    "language": "en-gb",
+    "base_url": "https://edoflaherty-prog.github.io/audio-files/"
+  },
+  "episodes": [
+    {
+      "file": "episodes/000-trailer.mp3",
+      "title": "Trailer: Episode Zero",
+      "description": "What this series is for, and what comes next.",
+      "published": "2026-12-01T21:40:00+00:00",
+      "guid": "compounder-000-trailer"
+    }
+  ]
+}
