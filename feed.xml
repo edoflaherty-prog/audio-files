@@ -6,12 +6,22 @@
     <atom:link href="https://edoflaherty-prog.github.io/audio-files/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private series on capital allocation, team building and owner judgement.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 01 Dec 2026 21:57:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:36:36 +0000</lastBuildDate>
     <itunes:author>The Compounder</itunes:author>
     <itunes:image href="https://edoflaherty-prog.github.io/audio-files/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>2. When the Software Reads the X-Ray</title>
+      <description>AI that reads dental X-rays: who is using it, what the trials show against the sellers' claims, and what to ask before a small clinic group buys.</description>
+      <itunes:summary>AI that reads dental X-rays: who is using it, what the trials show against the sellers' claims, and what to ask before a small clinic group buys.</itunes:summary>
+      <guid isPermaLink="false">compounder-002</guid>
+      <pubDate>Thu, 03 Dec 2026 05:36:36 +0000</pubDate>
+      <enclosure url="https://edoflaherty-prog.github.io/audio-files/episodes/002-when-the-software-reads-the-x-ray.mp3" length="4945908" type="audio/mpeg"/>
+      <itunes:duration>495</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>1. Where Your Next Euro Goes</title>
       <description>Capital allocation for owner operators: the Singleton story, the five places a euro can go, and how to set a hurdle rate.</description>

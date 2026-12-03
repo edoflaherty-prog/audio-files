@@ -20,6 +20,13 @@
       "description": "Capital allocation for owner operators: the Singleton story, the five places a euro can go, and how to set a hurdle rate.",
       "published": "2026-12-01T21:57:00+00:00",
       "guid": "compounder-001"
+    },
+    {
+      "file": "episodes/002-when-the-software-reads-the-x-ray.mp3",
+      "title": "2. When the Software Reads the X-Ray",
+      "description": "AI that reads dental X-rays: who is using it, what the trials show against the sellers' claims, and what to ask before a small clinic group buys.",
+      "published": "2026-12-03T05:36:36+00:00",
+      "guid": "compounder-002"
     }
   ]
 }
