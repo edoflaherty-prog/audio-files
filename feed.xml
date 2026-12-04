@@ -6,12 +6,22 @@
     <atom:link href="https://edoflaherty-prog.github.io/audio-files/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private series on capital allocation, team building and owner judgement.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 03 Dec 2026 05:36:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:35:45 +0000</lastBuildDate>
     <itunes:author>The Compounder</itunes:author>
     <itunes:image href="https://edoflaherty-prog.github.io/audio-files/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>3. The Bonus That Backfires</title>
+      <description>How incentives backfire: Sears car centres, Wells Fargo, what the research shows, and how to pay people whose work the customer cannot judge.</description>
+      <itunes:summary>How incentives backfire: Sears car centres, Wells Fargo, what the research shows, and how to pay people whose work the customer cannot judge.</itunes:summary>
+      <guid isPermaLink="false">compounder-003</guid>
+      <pubDate>Fri, 04 Dec 2026 05:35:45 +0000</pubDate>
+      <enclosure url="https://edoflaherty-prog.github.io/audio-files/episodes/003-the-bonus-that-backfires.mp3" length="4760952" type="audio/mpeg"/>
+      <itunes:duration>476</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>2. When the Software Reads the X-Ray</title>
       <description>AI that reads dental X-rays: who is using it, what the trials show against the sellers' claims, and what to ask before a small clinic group buys.</description>
