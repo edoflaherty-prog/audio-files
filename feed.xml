@@ -6,12 +6,22 @@
     <atom:link href="https://edoflaherty-prog.github.io/audio-files/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private series on capital allocation, team building and owner judgement.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sat, 05 Dec 2026 05:32:56 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 05:34:33 +0000</lastBuildDate>
     <itunes:author>The Compounder</itunes:author>
     <itunes:image href="https://edoflaherty-prog.github.io/audio-files/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>5. The Sweet Shop and the Simulator</title>
+      <description>Average versus incremental returns: See's Candies, a flight simulator business, Starbucks in 2008, and how to measure what your latest money earned.</description>
+      <itunes:summary>Average versus incremental returns: See's Candies, a flight simulator business, Starbucks in 2008, and how to measure what your latest money earned.</itunes:summary>
+      <guid isPermaLink="false">compounder-005</guid>
+      <pubDate>Sun, 06 Dec 2026 05:34:33 +0000</pubDate>
+      <enclosure url="https://edoflaherty-prog.github.io/audio-files/episodes/005-the-sweet-shop-and-the-simulator.mp3" length="4873548" type="audio/mpeg"/>
+      <itunes:duration>487</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>4. Write the Obituary First</title>
       <description>Inversion and pre-mortems: Target's failed move into Canada, Munger and Klein, how thin the evidence is, and how to run one before a big commitment.</description>
