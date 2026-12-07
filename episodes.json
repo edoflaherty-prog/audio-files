@@ -48,6 +48,13 @@
       "description": "Average versus incremental returns: See's Candies, a flight simulator business, Starbucks in 2008, and how to measure what your latest money earned.",
       "published": "2026-12-06T05:34:33+00:00",
       "guid": "compounder-005"
+    },
+    {
+      "file": "episodes/006-the-hour-nobody-banked.mp3",
+      "title": "6. The Hour Nobody Banked",
+      "description": "Where AI has measurably raised productivity and where it has not: call centres, coders, the British civil service, Denmark, and how to bank the time saved.",
+      "published": "2026-12-07T05:34:10+00:00",
+      "guid": "compounder-006"
     }
   ]
 }
