@@ -6,12 +6,22 @@
     <atom:link href="https://edoflaherty-prog.github.io/audio-files/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private series on capital allocation, team building and owner judgement.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 07 Dec 2026 05:34:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:33:06 +0000</lastBuildDate>
     <itunes:author>The Compounder</itunes:author>
     <itunes:image href="https://edoflaherty-prog.github.io/audio-files/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>7. The Man in the Orange Apron</title>
+      <description>Which few jobs decide results: Home Depot under Nardelli, the two tests for a critical role, what hiring research supports, and why bought-in stars fade.</description>
+      <itunes:summary>Which few jobs decide results: Home Depot under Nardelli, the two tests for a critical role, what hiring research supports, and why bought-in stars fade.</itunes:summary>
+      <guid isPermaLink="false">compounder-007</guid>
+      <pubDate>Tue, 08 Dec 2026 05:33:06 +0000</pubDate>
+      <enclosure url="https://edoflaherty-prog.github.io/audio-files/episodes/007-the-man-in-the-orange-apron.mp3" length="4967584" type="audio/mpeg"/>
+      <itunes:duration>497</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>6. The Hour Nobody Banked</title>
       <description>Where AI has measurably raised productivity and where it has not: call centres, coders, the British civil service, Denmark, and how to bank the time saved.</description>
