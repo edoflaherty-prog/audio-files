@@ -6,12 +6,22 @@
     <atom:link href="https://edoflaherty-prog.github.io/audio-files/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private series on capital allocation, team building and owner judgement.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 08 Dec 2026 05:33:06 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 05:35:41 +0000</lastBuildDate>
     <itunes:author>The Compounder</itunes:author>
     <itunes:image href="https://edoflaherty-prog.github.io/audio-files/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>8. What Happened to the Others</title>
+      <description>The outside view: Kahneman's eight-year textbook, Edinburgh's trams, reference class forecasting, how thin the proof is, and finding your own base rate.</description>
+      <itunes:summary>The outside view: Kahneman's eight-year textbook, Edinburgh's trams, reference class forecasting, how thin the proof is, and finding your own base rate.</itunes:summary>
+      <guid isPermaLink="false">compounder-008</guid>
+      <pubDate>Wed, 09 Dec 2026 05:35:41 +0000</pubDate>
+      <enclosure url="https://edoflaherty-prog.github.io/audio-files/episodes/008-what-happened-to-the-others.mp3" length="4778719" type="audio/mpeg"/>
+      <itunes:duration>478</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>7. The Man in the Orange Apron</title>
       <description>Which few jobs decide results: Home Depot under Nardelli, the two tests for a critical role, what hiring research supports, and why bought-in stars fade.</description>
