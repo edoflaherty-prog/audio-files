@@ -6,12 +6,22 @@
     <atom:link href="https://edoflaherty-prog.github.io/audio-files/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private series on capital allocation, team building and owner judgement.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 13 Dec 2026 05:30:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 05:36:50 +0000</lastBuildDate>
     <itunes:author>The Compounder</itunes:author>
     <itunes:image href="https://edoflaherty-prog.github.io/audio-files/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>13. The Office Down the Hall</title>
+      <description>Hiring a first general manager: Sam Walton's failed 1974 handover, what the research on founders shows, and the three lists that make a handover hold.</description>
+      <itunes:summary>Hiring a first general manager: Sam Walton's failed 1974 handover, what the research on founders shows, and the three lists that make a handover hold.</itunes:summary>
+      <guid isPermaLink="false">compounder-013</guid>
+      <pubDate>Mon, 14 Dec 2026 05:36:50 +0000</pubDate>
+      <enclosure url="https://edoflaherty-prog.github.io/audio-files/episodes/013-the-office-down-the-hall.mp3" length="5020088" type="audio/mpeg"/>
+      <itunes:duration>502</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>12. Thirty-Eight Cheques</title>
       <description>How to Make a Billion in Nine Steps by Richard Harpin: HomeServe's start, the renewal sums for a membership plan, and what the mis-selling fine cost.</description>
