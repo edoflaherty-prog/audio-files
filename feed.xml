@@ -6,12 +6,22 @@
     <atom:link href="https://edoflaherty-prog.github.io/audio-files/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private series on capital allocation, team building and owner judgement.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 14 Dec 2026 05:36:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:36:51 +0000</lastBuildDate>
     <itunes:author>The Compounder</itunes:author>
     <itunes:image href="https://edoflaherty-prog.github.io/audio-files/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>14. The Best of the Eleven</title>
+      <description>Good to Great by Jim Collins: first who then what, the hedgehog ratio, what became of its eleven companies, and what a small group can still use.</description>
+      <itunes:summary>Good to Great by Jim Collins: first who then what, the hedgehog ratio, what became of its eleven companies, and what a small group can still use.</itunes:summary>
+      <guid isPermaLink="false">compounder-014</guid>
+      <pubDate>Tue, 15 Dec 2026 05:36:51 +0000</pubDate>
+      <enclosure url="https://edoflaherty-prog.github.io/audio-files/episodes/014-the-best-of-the-eleven.mp3" length="4822339" type="audio/mpeg"/>
+      <itunes:duration>482</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>13. The Office Down the Hall</title>
       <description>Hiring a first general manager: Sam Walton's failed 1974 handover, what the research on founders shows, and the three lists that make a handover hold.</description>
