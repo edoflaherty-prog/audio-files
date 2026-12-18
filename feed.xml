@@ -6,12 +6,22 @@
     <atom:link href="https://edoflaherty-prog.github.io/audio-files/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private series on capital allocation, team building and owner judgement.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 17 Dec 2026 05:38:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:37:10 +0000</lastBuildDate>
     <itunes:author>The Compounder</itunes:author>
     <itunes:image href="https://edoflaherty-prog.github.io/audio-files/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>17. The Plane Nobody Could Cancel</title>
+      <description>Sunk costs: Concorde's treaty with no exit, how British Airways later made it pay, what the research shows, and setting a state and a date to stop.</description>
+      <itunes:summary>Sunk costs: Concorde's treaty with no exit, how British Airways later made it pay, what the research shows, and setting a state and a date to stop.</itunes:summary>
+      <guid isPermaLink="false">compounder-017</guid>
+      <pubDate>Fri, 18 Dec 2026 05:37:10 +0000</pubDate>
+      <enclosure url="https://edoflaherty-prog.github.io/audio-files/episodes/017-the-plane-nobody-could-cancel.mp3" length="4882950" type="audio/mpeg"/>
+      <itunes:duration>488</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>16. The Other Bidder</title>
       <description>The Dealmaker by Guy Hands: Angel Trains, the EMI buyout that cost him everything, and three tests of price, debt and plan before you buy a business.</description>
