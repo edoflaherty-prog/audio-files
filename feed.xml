@@ -6,12 +6,22 @@
     <atom:link href="https://edoflaherty-prog.github.io/audio-files/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private series on capital allocation, team building and owner judgement.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:37:10 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 05:39:44 +0000</lastBuildDate>
     <itunes:author>The Compounder</itunes:author>
     <itunes:image href="https://edoflaherty-prog.github.io/audio-files/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>18. The Yellow Lawn</title>
+      <description>The 7 Habits by Stephen Covey: the two habits that matter when you manage from a distance, what the research shows, and a one-page way to hand over results.</description>
+      <itunes:summary>The 7 Habits by Stephen Covey: the two habits that matter when you manage from a distance, what the research shows, and a one-page way to hand over results.</itunes:summary>
+      <guid isPermaLink="false">compounder-018</guid>
+      <pubDate>Sat, 19 Dec 2026 05:39:44 +0000</pubDate>
+      <enclosure url="https://edoflaherty-prog.github.io/audio-files/episodes/018-the-yellow-lawn.mp3" length="4886855" type="audio/mpeg"/>
+      <itunes:duration>489</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>17. The Plane Nobody Could Cancel</title>
       <description>Sunk costs: Concorde's treaty with no exit, how British Airways later made it pay, what the research shows, and setting a state and a date to stop.</description>
