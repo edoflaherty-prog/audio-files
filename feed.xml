@@ -6,12 +6,22 @@
     <atom:link href="https://edoflaherty-prog.github.io/audio-files/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private series on capital allocation, team building and owner judgement.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:36:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:42:47 +0000</lastBuildDate>
     <itunes:author>The Compounder</itunes:author>
     <itunes:image href="https://edoflaherty-prog.github.io/audio-files/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>20. Nothing Here to Sell</title>
+      <description>Built to Sell by John Warrillow: what makes a business sellable, why much of the price gap is the owner's own wages, and where the parable fails a clinic.</description>
+      <itunes:summary>Built to Sell by John Warrillow: what makes a business sellable, why much of the price gap is the owner's own wages, and where the parable fails a clinic.</itunes:summary>
+      <guid isPermaLink="false">compounder-020</guid>
+      <pubDate>Mon, 21 Dec 2026 05:42:47 +0000</pubDate>
+      <enclosure url="https://edoflaherty-prog.github.io/audio-files/episodes/020-nothing-here-to-sell.mp3" length="4859431" type="audio/mpeg"/>
+      <itunes:duration>486</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>19. Five Years to Grind a Lens</title>
       <description>Training that survives staff leaving: a wartime lens shortage, the method Toyota kept, what the evidence shows, and the one page that holds a job's key points.</description>
