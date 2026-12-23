@@ -6,12 +6,22 @@
     <atom:link href="https://edoflaherty-prog.github.io/audio-files/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private series on capital allocation, team building and owner judgement.</description>
     <language>en-gb</language>
-    <lastBuildDate>Tue, 22 Dec 2026 05:39:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:41:51 +0000</lastBuildDate>
     <itunes:author>The Compounder</itunes:author>
     <itunes:image href="https://edoflaherty-prog.github.io/audio-files/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>22. The Pilot Who Sold the Fighter</title>
+      <description>The Outsiders by William Thorndike: the astronaut who shrank General Dynamics, why cash should go to the centre, and where the book flatters its heroes.</description>
+      <itunes:summary>The Outsiders by William Thorndike: the astronaut who shrank General Dynamics, why cash should go to the centre, and where the book flatters its heroes.</itunes:summary>
+      <guid isPermaLink="false">compounder-022</guid>
+      <pubDate>Wed, 23 Dec 2026 05:41:51 +0000</pubDate>
+      <enclosure url="https://edoflaherty-prog.github.io/audio-files/episodes/022-the-pilot-who-sold-the-fighter.mp3" length="4947735" type="audio/mpeg"/>
+      <itunes:duration>495</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>21. Thirteenth in the Queue</title>
       <description>AI answering the clinic phone: who sells it, what patients of English GP surgeries reported, the sums for a small group, and why your call log comes first.</description>
