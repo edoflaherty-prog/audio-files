@@ -6,12 +6,22 @@
     <atom:link href="https://edoflaherty-prog.github.io/audio-files/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private series on capital allocation, team building and owner judgement.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:41:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:37:23 +0000</lastBuildDate>
     <itunes:author>The Compounder</itunes:author>
     <itunes:image href="https://edoflaherty-prog.github.io/audio-files/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>23. A Very Cheap Notebook</title>
+      <description>Decision journals: Ray Dalio's 1982 call that emptied his firm, the notebook Drucker and Kahneman advised, what the research shows, and four lines to write.</description>
+      <itunes:summary>Decision journals: Ray Dalio's 1982 call that emptied his firm, the notebook Drucker and Kahneman advised, what the research shows, and four lines to write.</itunes:summary>
+      <guid isPermaLink="false">compounder-023</guid>
+      <pubDate>Thu, 24 Dec 2026 05:37:23 +0000</pubDate>
+      <enclosure url="https://edoflaherty-prog.github.io/audio-files/episodes/023-a-very-cheap-notebook.mp3" length="4901489" type="audio/mpeg"/>
+      <itunes:duration>490</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>22. The Pilot Who Sold the Fighter</title>
       <description>The Outsiders by William Thorndike: the astronaut who shrank General Dynamics, why cash should go to the centre, and where the book flatters its heroes.</description>
