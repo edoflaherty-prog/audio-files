@@ -6,12 +6,22 @@
     <atom:link href="https://edoflaherty-prog.github.io/audio-files/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private series on capital allocation, team building and owner judgement.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 24 Dec 2026 05:37:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:32:42 +0000</lastBuildDate>
     <itunes:author>The Compounder</itunes:author>
     <itunes:image href="https://edoflaherty-prog.github.io/audio-files/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>24. When the Manager Left</title>
+      <description>Traction by Gino Wickman: weekly numbers, ninety-day priorities, one name per job, and what Indian textile mills show about why good routines lapse.</description>
+      <itunes:summary>Traction by Gino Wickman: weekly numbers, ninety-day priorities, one name per job, and what Indian textile mills show about why good routines lapse.</itunes:summary>
+      <guid isPermaLink="false">compounder-024</guid>
+      <pubDate>Fri, 25 Dec 2026 05:32:42 +0000</pubDate>
+      <enclosure url="https://edoflaherty-prog.github.io/audio-files/episodes/024-when-the-manager-left.mp3" length="4800656" type="audio/mpeg"/>
+      <itunes:duration>480</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>23. A Very Cheap Notebook</title>
       <description>Decision journals: Ray Dalio's 1982 call that emptied his firm, the notebook Drucker and Kahneman advised, what the research shows, and four lines to write.</description>
