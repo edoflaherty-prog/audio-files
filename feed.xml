@@ -6,12 +6,22 @@
     <atom:link href="https://edoflaherty-prog.github.io/audio-files/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private series on capital allocation, team building and owner judgement.</description>
     <language>en-gb</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:37:59 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:39:48 +0000</lastBuildDate>
     <itunes:author>The Compounder</itunes:author>
     <itunes:image href="https://edoflaherty-prog.github.io/audio-files/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>26. Five Dollars a Day</title>
+      <description>The Lean Startup by Eric Ries: a forty million dollar launch nobody tested, what trials of the method show, and how to test a software idea before funding it.</description>
+      <itunes:summary>The Lean Startup by Eric Ries: a forty million dollar launch nobody tested, what trials of the method show, and how to test a software idea before funding it.</itunes:summary>
+      <guid isPermaLink="false">compounder-026</guid>
+      <pubDate>Sun, 27 Dec 2026 05:39:48 +0000</pubDate>
+      <enclosure url="https://edoflaherty-prog.github.io/audio-files/episodes/026-five-dollars-a-day.mp3" length="4757813" type="audio/mpeg"/>
+      <itunes:duration>476</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>25. The Judge Who Never Said It</title>
       <description>AI errors, leaks and over-reliance: Deloitte's invented footnotes, a top law firm's apology, why better tools get checked less, and a one-page rule.</description>
