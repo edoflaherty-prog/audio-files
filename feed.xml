@@ -6,12 +6,22 @@
     <atom:link href="https://edoflaherty-prog.github.io/audio-files/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private series on capital allocation, team building and owner judgement.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:39:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:40:08 +0000</lastBuildDate>
     <itunes:author>The Compounder</itunes:author>
     <itunes:image href="https://edoflaherty-prog.github.io/audio-files/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>28. Paid Before the Parts</title>
+      <description>Scaling Up by Verne Harnish: Dell's 1993 cash crunch, why growth eats cash and leaders first, a clinic's cash cycle, and where the method is oversold.</description>
+      <itunes:summary>Scaling Up by Verne Harnish: Dell's 1993 cash crunch, why growth eats cash and leaders first, a clinic's cash cycle, and where the method is oversold.</itunes:summary>
+      <guid isPermaLink="false">compounder-028</guid>
+      <pubDate>Tue, 29 Dec 2026 05:40:08 +0000</pubDate>
+      <enclosure url="https://edoflaherty-prog.github.io/audio-files/episodes/028-paid-before-the-parts.mp3" length="4902795" type="audio/mpeg"/>
+      <itunes:duration>490</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>27. The Shop That Bought the Street</title>
       <description>How much debt an owner-run business should carry: Arnotts and its property loans, rent as debt, the bad-year test, and a one-page list of commitments.</description>
