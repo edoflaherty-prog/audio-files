@@ -6,12 +6,22 @@
     <atom:link href="https://edoflaherty-prog.github.io/audio-files/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private series on capital allocation, team building and owner judgement.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 30 Dec 2026 05:39:23 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 05:34:05 +0000</lastBuildDate>
     <itunes:author>The Compounder</itunes:author>
     <itunes:image href="https://edoflaherty-prog.github.io/audio-files/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>30. Eight Minutes Alone</title>
+      <description>Buy Back Your Time by Dan Martell: a 1951 study of Swedish bosses, the buyback rate sums, what the research shows, and why a freed hour needs a job.</description>
+      <itunes:summary>Buy Back Your Time by Dan Martell: a 1951 study of Swedish bosses, the buyback rate sums, what the research shows, and why a freed hour needs a job.</itunes:summary>
+      <guid isPermaLink="false">compounder-030</guid>
+      <pubDate>Thu, 31 Dec 2026 05:34:05 +0000</pubDate>
+      <enclosure url="https://edoflaherty-prog.github.io/audio-files/episodes/030-eight-minutes-alone.mp3" length="4824165" type="audio/mpeg"/>
+      <itunes:duration>482</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>29. Totally Doable</title>
       <description>AI smile simulations: what the sellers claim, what studies show on acceptance and on matching the result, the EU rules, and what to ask before buying.</description>
