@@ -6,12 +6,22 @@
     <atom:link href="https://edoflaherty-prog.github.io/audio-files/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private series on capital allocation, team building and owner judgement.</description>
     <language>en-gb</language>
-    <lastBuildDate>Thu, 31 Dec 2026 05:34:05 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:43:13 +0000</lastBuildDate>
     <itunes:author>The Compounder</itunes:author>
     <itunes:image href="https://edoflaherty-prog.github.io/audio-files/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>31. The Name on the Door</title>
+      <description>Keeping star specialists: the sacking of Maurice Saatchi, what surgeons and analysts show about portable talent, and three questions to ask before one leaves.</description>
+      <itunes:summary>Keeping star specialists: the sacking of Maurice Saatchi, what surgeons and analysts show about portable talent, and three questions to ask before one leaves.</itunes:summary>
+      <guid isPermaLink="false">compounder-031</guid>
+      <pubDate>Fri, 01 Jan 2027 05:43:13 +0000</pubDate>
+      <enclosure url="https://edoflaherty-prog.github.io/audio-files/episodes/031-the-name-on-the-door.mp3" length="4856558" type="audio/mpeg"/>
+      <itunes:duration>486</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>30. Eight Minutes Alone</title>
       <description>Buy Back Your Time by Dan Martell: a 1951 study of Swedish bosses, the buyback rate sums, what the research shows, and why a freed hour needs a job.</description>
