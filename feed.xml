@@ -6,12 +6,22 @@
     <atom:link href="https://edoflaherty-prog.github.io/audio-files/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A private series on capital allocation, team building and owner judgement.</description>
     <language>en-gb</language>
-    <lastBuildDate>Fri, 01 Jan 2027 05:43:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:43:59 +0000</lastBuildDate>
     <itunes:author>The Compounder</itunes:author>
     <itunes:image href="https://edoflaherty-prog.github.io/audio-files/cover.jpg"/>
     <itunes:category text="Business"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
+    <item>
+      <title>32. The Useful Many</title>
+      <description>The 80/20 Principle by Richard Koch: a Swedish firm whose biggest customers lost it money, what studies show, and why Walmart put 8,500 lines back.</description>
+      <itunes:summary>The 80/20 Principle by Richard Koch: a Swedish firm whose biggest customers lost it money, what studies show, and why Walmart put 8,500 lines back.</itunes:summary>
+      <guid isPermaLink="false">compounder-032</guid>
+      <pubDate>Sat, 02 Jan 2027 05:43:59 +0000</pubDate>
+      <enclosure url="https://edoflaherty-prog.github.io/audio-files/episodes/032-the-useful-many.mp3" length="4751802" type="audio/mpeg"/>
+      <itunes:duration>475</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>31. The Name on the Door</title>
       <description>Keeping star specialists: the sacking of Maurice Saatchi, what surgeons and analysts show about portable talent, and three questions to ask before one leaves.</description>
